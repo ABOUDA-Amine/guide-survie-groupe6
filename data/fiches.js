@@ -35,18 +35,13 @@ const FICHES = [
     auteur: "L'équipe pédagogique"
   },
 
-  {  
-    titre: "Travailler dans la bibliothèque", 
-    categorie: "Études",
-    texte: "Parfaite le matin pour avancer sur ses dossiers. À privilégier si vous cherchez une prise électrique et le calme absolu.",
-    auteur: "Neziha" 
-  },
   {
     titre: "Organiser ses révisions efficacement",
     categorie: "Méthodes de travail",
     texte: "Diviser vos séances de travail en blocs de 45 minutes suivis d'une pause de 10 minutes. Rédiger des fiches synthétiques pour les formules clés et refaites les exercices sans regarder la correction afin de mieux mémoriser.",
     auteur: "Amna"
   },
+
   {
     titre: "Mieux organiser son quotidien",
     categorie: "Vie pratique",
@@ -102,20 +97,28 @@ const FICHES = [
     texte: "Un autre conseil.",
     auteur: "Amna"
   },
-{
+
+  {
     titre: "ma 3 fiche",
     categorie: "Bons plans",
     texte: "Un autre conseil.",
     auteur: "Amna"
   },
 
+  {
+    titre: "Organiser ses révisions efficacement",
+    categorie: "Méthodes de travail",
+    texte: "Divisez vos séances de travail en blocs de 45 minutes suivis d'une pause de 10 minutes. Rédigez des fiches synthétiques pour les formules clés",
+    auteur: "Amna"
+  },
 
   {
     titre: "Arriver avant 8h30",
     categorie: "Transport",
     texte: "Entre 8h30 et 9h, le trajet double de durée. Partir vingt minutes plus tôt vous en fait gagner quarante.",
     auteur: "L'équipe pédagogique"
-  }, 
+  },
+ 
   {
     titre: "Ne pas réviser à la dernière minute",
     categorie: "Méthodes de travail",
@@ -126,23 +129,32 @@ const FICHES = [
   {
     titre: "N'hésite pas à demander de l'aide",
     categorie: "Vie étudiante",
-    texte: "Si tu ne comprends pas un cours, pose tes questions aux professeurs ou travaille avec des camarades. Mieux vaut demander de l'aide dès le début que laisser les diffucltés s'accumuler avant les examens.",
+    texte: "Si tu ne comprends pas un cours, pose tes questions aux professeurs ou travaille avec des camarades. Mieux vaut demander de l'aide dès le début que laisser les diffucltés s'accumuler.",
     auteur: "Neziha"
   },
-{
-  titre: "Organise ton temps dès le début du semestre",
-  categorie: "Organisation",
-  texte: "Note les dates des examens, les devoirs et les échéances importantes dans un agenda. Planifie tes révisions à l’avance pour éviter le stress de dernière minute et garder du temps pour te reposer.",
-  auteur: "Neziha"
-},
+
+  {
+    titre: "Organise ton temps dès le début du semestre",
+    categorie: "Organisation",
+    texte: "Note les dates des examens, les devoirs et les échéances importantes dans un agenda. Planifie tes révisions à l’avance pour éviter le stress de dernière minute.",
+    auteur: "Neziha"
+  },
+
+  {
+    titre: "Travailler dans la bibliothèque",
+    categorie: "Études",
+    texte: "Parfaite le matin pour avancer sur ses dossiers. À privilégier si vous cherchez une prise électrique et le calme absolu.",
+    auteur: "Neziha"
+  },
 
   {
     titre: "Le premier rang n'est pas un piège",
     categorie: "Études",
     texte: "On y comprend mieux, on y pose plus de questions, et on y sort avec moins de choses à revoir le soir.",
     auteur: "L'équipe pédagogique"
-  } ,
- {
+  },
+
+  {
     titre: "Bien organiser sa journée",
     categorie: "Vie pratique",
     texte: "Planifie tes tâches importantes à l’avance et garde un peu de temps pour te reposer.",
@@ -156,7 +168,7 @@ const FICHES = [
     auteur: "cyrine"
   },
 
-   {
+  {
     titre: "Une méthode pour bien réviser",
     categorie: "etude",
     texte: "Travaille dans un endroit calme et fais des pauses régulières pour rester concentré.",
@@ -164,10 +176,45 @@ const FICHES = [
   },
 
   {
+    titre: "Le distributeur du deuxième",
+    categorie: "Vie pratique",
+    texte: "Il rend la monnaie. Celui du rez-de-chaussée, non.",
+    auteur: "cyrine"
+  }, 
+
+  {
     titre: "Manger sans se ruiner",
     categorie: "Bons plans",
     texte: "Les sandwicheries de la rue derrière sont deux fois moins chères qu'en face du campus, à cinq minutes à pied.",
     auteur: "L'équipe pédagogique"
+  },
+
+  { 
+    titre: "Organisation",
+    categorie: "Vie pratique",
+    texte: "Etre à jour et organisez vos cours.",
+    auteur: "Khadija"
+  },
+    
+  {
+    titre: "Evenement",
+    categorie: "Bons plans",
+    texte: "Participez aux plusieurs évènements que les clubs Dauphine organisent",
+    auteur: "Khadija"
+  },
+    
+  { 
+    titre: "Covoiturage",
+    categorie: "Transport",
+    texte: "Créez un groupe de covoiturage avec vos collègues",
+    auteur: "Khadija"
+  },
+
+  { 
+    titre: "Créez vos propres projets",
+    categorie: "Vie pratique",
+    texte: "Créez des projets personnels pour vous familiariser de la vie professionnelle.",
+    auteur: "Khadija"
   },
 
   {
@@ -177,43 +224,7 @@ const FICHES = [
     auteur: "L'équipe pédagogique"
   },
 
-  {
-    titre: "Organisation",
-    categorie: "Vie pratique",
-    texte: "Etre à jour et organisez vos cours.",
-    auteur: "Khadija"
-  },
-
-  {
-    titre: "Evenement",
-    categorie: "Bons plans",
-    texte: "Participez aux plusieurs évènements que les clubs Dauphine organisent",
-    auteur: "Khadija"
-  },
-
-  {
-    titre: "Covoiturage",
-    categorie: "Transport",
-    texte: "Créez un groupe de covoiturage avec vos collègues",
-    auteur: "Khadija"
-  },
-
   // ===== AJOUTEZ VOS FICHES CI-DESSOUS =====
-
-  {
-    titre: "Soyez à jour",
-    categorie: "Etude",
-    texte: "Essayez de ne pas tout laisser à la dernière minute. Révisez vos cours le même jour de la séance voire la même semaine. être a jour aide a gérer le stress",
-    auteur: "Khadija"
-  },
-
-  {
-    titre: "Créez vos propres projets",
-    categorie: "Vie pratique",
-    texte: "Créez des projets personnels pour vous familiariser de la vie professionnelle.",
-    auteur: "Khadija"
-  },
-
 
   {
     titre: "Le distributeur du deuxième",
@@ -222,27 +233,7 @@ const FICHES = [
     auteur: "amna"
   },
 
-    {
-    titre: "Faire des recherches sur votre domaine",
-    categorie: "Vie pratique",
-    texte: "Ne vous limitez pas à ce que vous voyez en classe, faites des recherches vous-même et enrichissez vos connaissances.",
-    auteur: "Khadija"
-  },
-
   {
-    titre: "Créer des amitiés",
-    categorie: "Vie Estudiantine",
-    texte: "N'ayez pas peur de prendre la premiere initiative.",
-    auteur: "selima"
-
-  },
-    {
-    titre: "Le distributeur du deuxième",
-    categorie: "Vie pratique",
-    texte: "Il rend la monnaie. Celui du rez-de-chaussée, non.",
-    auteur: "cyrine"
-  },
-    {
     titre: "Ne paniquez pas",
     categorie: "Côté psychologique",
     texte: "C'est normal de ne pas tout comprendre à la fois. Ayez confiance en vous même!",
@@ -262,10 +253,12 @@ const FICHES = [
     texte: "Il rend la monnaie. Celui du rez-de-chaussée, non.",
     auteur: "Neziha"
   },
-  {titre: "Mieux memoriser ses cours" ,
-   categorie:"Etudes",
-   texte:"Utilisez des fiches de révision, des exemples concrets et des exercices pour mieux retenir les informations.",
-   auteur: "cyrine"
+
+  {
+    titre: "Mieux memoriser ses cours" ,
+    categorie:"Etudes",
+    texte:"Utilisez des fiches de révision, des exemples concrets et des exercices pour mieux retenir les informations.",
+    auteur: "cyrine"
   },
 
 
