@@ -36,31 +36,44 @@ const FICHES = [
   },
 
   {
-    titre: "Créer des amitiés",
-    categorie: "Vie Estudiantine",
-    texte: "N'ayez pas peur de prendre la premiere initiative.",
-    auteur: "selima"
-    
+    titre: "Organiser ses révisions efficacement",
+    categorie: "Méthodes de travail",
+    texte: "Diviser vos séances de travail en blocs de 45 minutes suivis d'une pause de 10 minutes. Rédiger des fiches synthétiques pour les formules clés et refaites les exercices sans regarder la correction afin de mieux mémoriser.",
+    auteur: "Amna"
   },
 
   {
     titre: "Mieux organiser son quotidien",
     categorie: "Vie pratique",
-    texte: "Préparez chaque soir une petite liste de trois priorités pour le lendemain. Cela vous aidera à mieux gérer votre temps et à commencer la journée plus sereinement.",
+    texte: "Préparer chaque soir une petite liste de trois priorités pour le lendemain. Cela vous aidera à mieux gérer votre temps et à commencer la journée plus sereinement.",
+    auteur: "selima"
+  },
+
+ {
+    titre: "Réduire le stress en 5 minutes",
+    categorie: "Bien-être",
+    texte: "Fermer les yeux et respirez profondément : inspirer par le nez pendant 4 secondes, bloquer votre souffle 4 secondes, puis expirer lentement par la bouche pendant 6 secondes. Répéter ce cycle quatre fois pour calmer votre esprit.",
     auteur: "selima"
   },
 
   {
     titre: "Faire des économies au quotidien",
     categorie: "Bons plans",
-    texte: "Comparez les prix de plusieurs magasins avant d'acheter et profitez des promotions sur les produits que vous utilisez régulièrement. Pensez aussi à préparer une liste de courses pour éviter les achats impulsifs.",
+    texte: "Comparer les prix de plusieurs magasins avant d'acheter et profiter des promotions sur les produits que vous utilisez régulièrement. Penser aussi à préparer une liste de courses pour éviter les achats impulsifs.",
     auteur: "selima"
+  },
+
+  {
+    titre: "Organiser ses révisions efficacement",
+    categorie: "Méthodes de travail",
+    texte: "Diviser vos séances de travail en blocs de 45 minutes suivis d'une pause de 10 minutes. Rédiger des fiches synthétiques pour les formules clés et refaites les exercices sans regarder la correction afin de mieux mémoriser.",
+    auteur: "Amna"  
   },
 
   {
     titre: "Adopter de bonnes habitudes écologiques",
     categorie: "Vie pratique",
-    texte: "Utilisez une gourde réutilisable et privilégiez les sacs en tissu pour réduire les déchets au quotidien. De petits gestes simples peuvent contribuer à protéger l'environnement.",
+    texte: "Utiliser une gourde réutilisable et privilégier les sacs en tissu pour réduire les déchets au quotidien. De petits gestes simples peuvent contribuer à protéger l'environnement et à économiser de l'argent.",
     auteur: "selima"
   },
 
@@ -107,7 +120,7 @@ const FICHES = [
   },
  
   {
-    titre: "Ne révise pas à la dernière minute",
+    titre: "Ne pas réviser à la dernière minute",
     categorie: "Méthodes de travail",
     texte: "Relis tes cours régulièrement et fais des fiches après chaque chapitre. Même  30 minutes de révision par jour peuvent t'éviter de devoir tout apprendre à la veille des examens.",
     auteur: "Neziha"
@@ -179,7 +192,7 @@ const FICHES = [
   { 
     titre: "Organisation",
     categorie: "Vie pratique",
-    texte: "Soyez à jour et organisez vos cours.",
+    texte: "Etre à jour et organisez vos cours.",
     auteur: "Khadija"
   },
     
@@ -227,8 +240,8 @@ const FICHES = [
     auteur: "Khadija"
   },
 
-  {
-    titre: "soyez à jour",
+ {
+    titre: "Etre à jour",
     categorie: "Côté académique",
     texte: "il faut etre à jour pour bien réussir les devoirs",
     auteur: "selima"
